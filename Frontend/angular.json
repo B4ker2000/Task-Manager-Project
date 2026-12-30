@@ -27,8 +27,8 @@
             ],
             "styles": [
               "src/styles.css",
-              "src/app/Themes/themes.css",
-              "src/app/Accessibility/accessibility.css"
+              "src/app/themes/themes.css",
+              "src/app/accessibility/accessibility.css"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
