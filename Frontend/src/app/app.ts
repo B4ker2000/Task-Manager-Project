@@ -1,7 +1,7 @@
 import { Component, signal, OnInit, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { FormsModule } from '@angular/forms';
-import { PopupComponent } from './Components/popup.component';
+import { PopupComponent } from './components/popup.component';
 import { AsyncPipe } from '@angular/common';
 import { PopupService } from './services/popup.service';
 import { AuthService } from './services/auth.service';
